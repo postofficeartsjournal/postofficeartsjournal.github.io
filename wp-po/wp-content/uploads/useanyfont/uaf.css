@@ -1,0 +1,15 @@
+				@font-face {
+					font-family: 'ziclets';
+					src: url('https://postofficeartsjournal.github.io/wp-po/wp-content/uploads/useanyfont/160203012310ziclets.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.ziclets{font-family: 'ziclets' !important;}
+
+						h2{
+					font-family: 'ziclets' !important;
+				}
+						h1{
+					font-family: 'ziclets' !important;
+				}
+		
